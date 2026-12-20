@@ -4,6 +4,8 @@
 爱发电主页：https://ifdian.net/a/a1zidan
 # QQ群创建通知！！！ #
 QQ群号：**1141106087**，欢迎你的加入来讨论或者提出意见！
+# Discord建立通知！！！ #
+为了让更多国际友人加入和聊天，我特意开放了此Discord：**https://discord.gg/7wQcDQA3gY**
 ## 中文说明
 感谢您的关注！本人是一名初中生，日常生活中只有很少的时间能打代码，所以我很希望你们可以帮我优化或者提意见，也可以发邮件到1844655820@qq.com。
 ### 更新日志
@@ -20,7 +22,8 @@ MC_save_auto_backup is a tool developed in C++14.
 
 ## English Description
 Thank you for your interest! I am a middle school student from China, and I only have a limited amount of free time to code in my daily life. Therefore, I would greatly appreciate it if you could help me optimize the code or provide feedback. You can also email me at 1844655820@qq.com.
-
+# our Discord #
+Discord:**https://discord.gg/7wQcDQA3gY**
 ### Changelog
 **2026.12.20 (UTC+8)**: Initial verification on my local machine confirms that it runs successfully. Added memory management mechanisms and manual backup features. Please do not add double quotes to the path. You need to download the `.exe` file (if you plan to use it directly) or view the source code (a single `.cpp` file).
 
