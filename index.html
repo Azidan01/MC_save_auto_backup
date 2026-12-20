@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MC_save_auto_backup - Minecraft 存档自动备份工具</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 680px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 56px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #58a6ff;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #8b949e;
+      margin-bottom: 32px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .feature {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: left;
+    }
+
+    .feature h3 {
+      font-size: 15px;
+      color: #58a6ff;
+      margin-bottom: 6px;
+    }
+
+    .feature p {
+      font-size: 13px;
+      color: #8b949e;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: #238636;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #2ea043;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: #21262d;
+      color: #e6edf3;
+      border: 1px solid #30363d;
+    }
+
+    .btn-secondary:hover {
+      background: #30363d;
+      transform: translateY(-2px);
+    }
+
+    .warning {
+      background: #161b22;
+      border-left: 4px solid #d29922;
+      padding: 16px 20px;
+      border-radius: 6px;
+      text-align: left;
+      font-size: 14px;
+      color: #8b949e;
+    }
+
+    .warning strong {
+      color: #d29922;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: #484f58;
+    }
+
+    .footer a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">💾</div>
+    
+    <h1>MC_save_auto_backup</h1>
+    <p class="subtitle">一个用 C++14 编写的 Minecraft 存档自动备份工具<br>再也不用担心存档丢失或损坏</p>
+
+    <div class="features">
+      <div class="feature">
+        <h3>⚡ 自动备份</h3>
+        <p>定时自动备份存档目录，无需手动操作</p>
+      </div>
+      <div class="feature">
+        <h3>🕐 时间戳命名</h3>
+        <p>备份文件按时间命名，方便回溯任意版本</p>
+      </div>
+      <div class="feature">
+        <h3>🪶 轻量小巧</h3>
+        <p>单个 exe 文件，无需安装，双击即用</p>
+      </div>
+    </div>
+
+    <div class="btn-group">
+      <a href="https://github.com/Azidan01/MC_save_auto_backup/releases" class="btn btn-primary">
+        ⬇️ 下载最新版本
+      </a>
+      <a href="https://github.com/Azidan01/MC_save_auto_backup" class="btn btn-secondary">
+        📂 查看源代码
+      </a>
+    </div>
+
+    <div class="warning">
+      <strong>⚠️ 使用前请注意：</strong>请以管理员身份运行程序，否则可能因权限不足无法写入存档目录。建议首次使用前手动备份一份存档。
+    </div>
+
+    <div class="footer">
+      由 <a href="https://github.com/Azidan01">Azidan01</a> 开发 · 
+      <a href="https://github.com/Azidan01/MC_save_auto_backup/blob/main/LICENSE">Apache 2.0 许可</a>
+    </div>
+  </div>
+</body>
+</html>
